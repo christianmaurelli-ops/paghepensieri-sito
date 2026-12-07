@@ -52,3 +52,30 @@ h2{font-size:40px;margin:0 0 28px}
 .links a:hover{border-color:var(--acc);transform:translateY(-2px)}
 .links strong{display:block;color:var(--acc2)}
 .links span{font-size:14px;color:var(--soft)}
+/* Pagina circolari */
+.circ{padding:60px 24px 80px}
+.circ h1{font-size:clamp(36px,5vw,52px);margin:8px 0 16px}
+.circ-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:30px 0 10px}
+.circ-chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;color:var(--ink);cursor:pointer}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.circ-search{flex:1;min-width:200px}
+.circ-search input{width:100%;padding:9px 13px;border:1px solid var(--line);border-radius:999px;font:inherit;font-size:15px;background:#fff}
+.circ-only{font-size:14px;color:var(--soft);display:flex;gap:6px;align-items:center}
+.circ-meta{font-size:14px;color:var(--soft);margin:0 0 18px}
+.circ-list{display:grid;gap:14px}
+.circ-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px}
+.circ-item.has-sint{border-left:4px solid var(--acc)}
+.circ-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;color:var(--soft)}
+.circ-head time{margin-left:auto}
+.badge{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:6px;background:var(--alt);color:var(--acc2)}
+.b-inps{background:#e3ecf7;color:#1f4f86}.b-inail{background:#e5f1e6;color:#2f6b35}.b-inl{background:#f6e9d9;color:#8a5414}.b-ministero{background:#ece7f4;color:#55407d}.b-entrate{background:#f7e3e3;color:#8a2f2f}
+.circ-item h2{font-size:23px;margin:10px 0 8px}
+.circ-sint{margin:0 0 10px;color:var(--ink)}
+.circ-item details{font-size:14px;color:var(--soft);margin-bottom:8px}
+.circ-item summary{cursor:pointer}
+.circ-item details p{margin:8px 0 0}
+.circ-link{font-size:15px;font-weight:600;text-decoration:none}
+.circ-empty{color:var(--soft)}
+.circ-note{font-size:13px;color:var(--soft);margin-top:30px}
+@media(max-width:760px){.circ-head time{margin-left:0;width:100%}}
