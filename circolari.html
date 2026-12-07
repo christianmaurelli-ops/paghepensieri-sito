@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circolari e novità INPS, INAIL, INL, Agenzia delle Entrate | Paghe e pensieri</title>
+<meta name="description" content="Le ultime circolari e note di INPS, INAIL, Ministero del Lavoro, Ispettorato e Agenzia delle Entrate su lavoro, paghe e contributi, con una sintesi a cura dello studio Paghe e pensieri di Bergamo.">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a href="index.html" class="logo">Paghe <span>e</span> pensieri</a>
+    <nav>
+      <a href="index.html#servizi">Servizi</a>
+      <a href="index.html#calcolatore">Calcolatore</a>
+      <a href="circolari.html" aria-current="page">Circolari</a>
+      <a href="index.html#contatti" class="btn-small">Contattaci</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap circ">
+  <p class="kicker">Aggiornamenti normativi</p>
+  <h1>Circolari e novità</h1>
+  <p class="lead">Circolari e note di INPS, INAIL, Ministero del Lavoro, Ispettorato Nazionale del Lavoro e Agenzia delle Entrate su lavoro, paghe e contributi. Per i documenti più importanti trovi una sintesi scritta dallo studio, sempre con il link al testo ufficiale.</p>
+
+  <div class="circ-bar">
+    <div class="circ-chips" role="group" aria-label="Filtra per ente">
+      <button type="button" class="chip on" data-ente="">Tutti</button>
+      <button type="button" class="chip" data-ente="INPS">INPS</button>
+      <button type="button" class="chip" data-ente="INAIL">INAIL</button>
+      <button type="button" class="chip" data-ente="Ministero del Lavoro">Ministero</button>
+      <button type="button" class="chip" data-ente="INL">INL</button>
+      <button type="button" class="chip" data-ente="Agenzia delle Entrate">Entrate</button>
+    </div>
+    <label class="circ-search"><span class="hidden">Cerca</span><input type="search" id="q" placeholder="Cerca per parola o numero"></label>
+    <label class="circ-only"><input type="checkbox" id="solo-sintesi"> Solo con sintesi</label>
+  </div>
+
+  <p class="circ-meta" id="meta"></p>
+  <div id="lista" class="circ-list" aria-live="polite">
+    <p class="circ-empty">Caricamento…</p>
+  </div>
+
+  <p class="circ-note">Le sintesi hanno solo scopo informativo e non sostituiscono la lettura del testo ufficiale né un parere sul caso concreto. Per un approfondimento <a href="index.html#contatti">contattaci</a>.</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>Paghe e pensieri</strong> · Christian Maurelli, Consulente del Lavoro · Largo Porta Nuova 14, 24122 Bergamo (BG)</p>
+    <p>P.IVA 04446060164 · Iscritto al n. 742 dell'Albo dei Consulenti del Lavoro, Consiglio Provinciale dell'Ordine di Bergamo</p>
+    <p><a href="index.html">Torna al sito</a> · <a href="privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var lista = document.getElementById('lista'), meta = document.getElementById('meta');
+  var q = document.getElementById('q'), solo = document.getElementById('solo-sintesi');
+  var ente = '', atti = [];
+  var mesi = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+  function data(iso){ var p = iso.split('-'); return (+p[2]) + ' ' + mesi[+p[1]-1] + ' ' + p[0]; }
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function sigla(e){ return {'Agenzia delle Entrate':'entrate','Ministero del Lavoro':'ministero'}[e] || e.toLowerCase(); }
+
+  function mostra(){
+    var t = q.value.trim().toLowerCase();
+    var sel = atti.filter(function(a){
+      if (ente && a.ente !== ente) return false;
+      if (solo.checked && !a.sintesi) return false;
+      if (t && (a.titolo + ' ' + a.oggetto + ' ' + a.numero + ' ' + (a.sintesi||'')).toLowerCase().indexOf(t) < 0) return false;
+      return true;
+    });
+    if (!sel.length){ lista.innerHTML = '<p class="circ-empty">Nessun documento con questi filtri.</p>'; return; }
+    lista.innerHTML = sel.map(function(a){
+      return '<article class="circ-item' + (a.sintesi ? ' has-sint' : '') + '">' +
+        '<div class="circ-head"><span class="badge b-' + sigla(a.ente) + '">' + esc(a.ente) + '</span>' +
+        '<span class="circ-num">' + esc(a.tipo) + (/^prot/.test(a.numero) ? ' ' : ' n. ') + esc(a.numero) + '</span>' +
+        '<time datetime="' + a.data + '">' + data(a.data) + '</time></div>' +
+        '<h2>' + esc(a.titolo) + '</h2>' +
+        (a.sintesi ? '<p class="circ-sint"><strong>In breve.</strong> ' + esc(a.sintesi) + '</p>' : '') +
+        '<details><summary>Oggetto ufficiale</summary><p>' + esc(a.oggetto) + '</p></details>' +
+        '<a class="circ-link" href="' + esc(a.url) + '" target="_blank" rel="noopener">Leggi il testo ufficiale ↗</a>' +
+        '</article>';
+    }).join('');
+  }
+
+  fetch('circolari.json', {cache: 'no-cache'}).then(function(r){ return r.json(); }).then(function(d){
+    atti = d.atti.sort(function(a,b){ return a.data < b.data ? 1 : a.data > b.data ? -1 : 0; });
+    meta.textContent = atti.length + ' documenti · ultimo aggiornamento ' + data(d.aggiornato);
+    mostra();
+  }).catch(function(){ lista.innerHTML = '<p class="circ-empty">Elenco non disponibile al momento.</p>'; });
+
+  document.querySelectorAll('.chip').forEach(function(b){ b.addEventListener('click', function(){
+    document.querySelectorAll('.chip').forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on'); ente = b.dataset.ente; mostra();
+  }); });
+  q.addEventListener('input', mostra); solo.addEventListener('change', mostra);
+})();
+</script>
+</body>
+</html>
