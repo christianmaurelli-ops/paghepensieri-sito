@@ -15,6 +15,7 @@
     <nav>
       <a href="#servizi">Servizi</a>
       <a href="#studio">Lo studio</a>
+      <a href="#calcolatore">Calcolatore</a>
       <a href="#link">Link utili</a>
       <a href="#contatti" class="btn-small">Contattaci</a>
     </nav>
@@ -74,6 +75,174 @@
     </div>
   </div>
 </section>
+
+<!-- ============ CALCOLATORE LORDO / NETTO / COSTO AZIENDA 2026 ============ -->
+<section id="calcolatore" class="section">
+  <div class="wrap">
+    <h2>Calcolatore lordo, netto e costo azienda</h2>
+    <p class="intro">Una stima rapida per il 2026: parti dalla retribuzione lorda annua o dal netto mensile che vuoi garantire.</p>
+
+    <div class="pp-calc">
+      <form class="pp-in" onsubmit="return false">
+        <div class="pp-tabs" role="tablist">
+          <button type="button" class="pp-tab on" data-mode="lordo">Dal lordo annuo</button>
+          <button type="button" class="pp-tab" data-mode="netto">Dal netto mensile</button>
+        </div>
+
+        <label class="pp-f" id="pp-f-lordo">Retribuzione lorda annua (RAL)
+          <span class="pp-eur"><input id="pp-ral" type="number" min="0" step="100" value="28000" inputmode="decimal"></span>
+        </label>
+        <label class="pp-f" id="pp-f-netto" hidden>Netto mensile desiderato
+          <span class="pp-eur"><input id="pp-net" type="number" min="0" step="10" value="1600" inputmode="decimal"></span>
+        </label>
+
+        <div class="pp-row">
+          <label class="pp-f">Mensilità
+            <select id="pp-mens"><option>12</option><option selected>13</option><option>14</option></select>
+          </label>
+          <label class="pp-f">Contratto
+            <select id="pp-td"><option value="0">Tempo indeterminato</option><option value="1">Tempo determinato</option></select>
+          </label>
+        </div>
+
+        <details class="pp-adv">
+          <summary>Parametri avanzati</summary>
+          <div class="pp-row">
+            <label class="pp-f">Contributi INPS lavoratore %
+              <select id="pp-inpsdip"><option value="9.19" selected>9,19 (generalità)</option><option value="9.49">9,49 (con CIGS)</option></select>
+            </label>
+            <label class="pp-f">Contributi INPS azienda %
+              <input id="pp-inpsaz" type="number" step="0.01" value="30">
+            </label>
+          </div>
+          <div class="pp-row">
+            <label class="pp-f">INAIL %
+              <input id="pp-inail" type="number" step="0.01" value="0.5">
+            </label>
+            <label class="pp-f">Addizionale comunale %
+              <input id="pp-com" type="number" step="0.01" value="0.8">
+            </label>
+          </div>
+          <p class="pp-note">L'aliquota a carico azienda varia molto per settore, dimensione e CCNL: quella indicata è una media.</p>
+        </details>
+      </form>
+
+      <div class="pp-out" aria-live="polite">
+        <div class="pp-big">
+          <div><span>Netto mensile</span><strong id="o-netm">–</strong></div>
+          <div><span>Lordo annuo</span><strong id="o-ral">–</strong></div>
+          <div><span>Costo azienda annuo</span><strong id="o-costo">–</strong></div>
+        </div>
+        <table class="pp-tab-out">
+          <tr><td>Retribuzione lorda annua</td><td id="o-ral2"></td></tr>
+          <tr><td>− Contributi INPS lavoratore</td><td id="o-cdip"></td></tr>
+          <tr><td>− IRPEF netta</td><td id="o-irpef"></td></tr>
+          <tr><td>− Addizionali regionale e comunale</td><td id="o-add"></td></tr>
+          <tr class="pp-plus"><td>+ Taglio cuneo / trattamento integrativo</td><td id="o-bonus"></td></tr>
+          <tr class="pp-tot"><td>Netto annuo</td><td id="o-neta"></td></tr>
+          <tr class="pp-sep"><td>Contributi INPS e INAIL azienda</td><td id="o-caz"></td></tr>
+          <tr><td>Accantonamento TFR</td><td id="o-tfr"></td></tr>
+          <tr class="pp-tot"><td>Costo azienda annuo</td><td id="o-costo2"></td></tr>
+        </table>
+        <p class="pp-note">Stima indicativa per un lavoratore assunto per l'intero anno, senza familiari a carico né altri redditi, residente a Bergamo (addizionali calcolate per competenza). Non sostituisce l'elaborazione del cedolino: per un calcolo preciso <a href="#contatti">contattaci</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pp-calc{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;margin-top:24px}
+.pp-in,.pp-out{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.pp-tabs{display:flex;gap:6px;background:var(--alt);padding:4px;border-radius:10px;margin-bottom:18px}
+.pp-tab{flex:1;border:0;background:transparent;padding:9px 10px;border-radius:8px;font:inherit;font-size:15px;color:var(--soft);cursor:pointer}
+.pp-tab.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.pp-f{display:block;font-size:14px;color:var(--soft);margin-bottom:14px}
+.pp-f[hidden]{display:none}
+.pp-f input,.pp-f select{display:block;width:100%;margin-top:5px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg)}
+.pp-f input:focus,.pp-f select:focus{outline:2px solid var(--acc);outline-offset:-1px}
+.pp-eur{position:relative;display:block}
+.pp-eur::before{content:"€";position:absolute;left:12px;top:50%;transform:translateY(-35%);color:var(--soft)}
+.pp-eur input{padding-left:28px;font-size:20px}
+.pp-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pp-adv{margin-top:4px;border-top:1px solid var(--line);padding-top:12px}
+.pp-adv summary{cursor:pointer;color:var(--acc2);font-size:15px;margin-bottom:12px}
+.pp-big{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+.pp-big div{background:var(--alt);border-radius:10px;padding:12px}
+.pp-big span{display:block;font-size:13px;color:var(--soft)}
+.pp-big strong{font-family:Garamond,"EB Garamond",Georgia,serif;font-size:26px;font-weight:600;color:var(--ink)}
+.pp-big div:first-child strong{color:var(--acc)}
+.pp-tab-out{width:100%;border-collapse:collapse;font-size:15px}
+.pp-tab-out td{padding:7px 0;border-bottom:1px solid var(--line)}
+.pp-tab-out td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pp-tab-out .pp-tot td{font-weight:600;border-bottom:2px solid var(--ink)}
+.pp-tab-out .pp-sep td{padding-top:18px}
+.pp-tab-out .pp-plus td:last-child{color:#3d7a3a}
+.pp-note{font-size:13px;color:var(--soft);margin:14px 0 0;line-height:1.5}
+@media (max-width:820px){.pp-calc{grid-template-columns:1fr}.pp-big strong{font-size:21px}}
+@media (max-width:480px){.pp-big{grid-template-columns:1fr}.pp-row{grid-template-columns:1fr}}
+</style>
+
+<script>
+(function(){
+  /* Parametri 2026 — aggiornare ogni anno */
+  var P = {
+    irpef: [[28000,.23],[50000,.33],[Infinity,.43]],            // art. 11 TUIR come mod. da L. 199/2025
+    soglia1pc: 56224,                                           // prima fascia retribuzione pensionabile 2026 (Circ. INPS 6/2026)
+    addReg: [[15000,.0123],[28000,.0158],[50000,.0172],[Infinity,.0173]], // Lombardia 2026
+    tfr: .0691
+  };
+  function scaglioni(r, t){ var tax=0, prev=0; for (var i=0;i<t.length;i++){ var top=t[i][0]; if(r>prev){ tax += (Math.min(r,top)-prev)*t[i][1]; } prev=top; } return tax; }
+
+  function calcola(ral, o){
+    var cdip = ral*o.inpsDip/100 + Math.max(0, ral-P.soglia1pc)*.01;
+    var R = Math.max(0, ral - cdip);                            // reddito complessivo = solo lavoro dipendente
+    // somma esente cuneo (L. 207/2024, c. 4-5)
+    var esente = R<=8500 ? R*.071 : R<=15000 ? R*.053 : R<=20000 ? R*.048 : 0;
+    var lorda = scaglioni(R, P.irpef);
+    // detrazione art. 13 c. 1 TUIR
+    var d13 = R<=15000 ? 1955 : R<=28000 ? 1910+1190*(28000-R)/13000 : R<=50000 ? 1910*(50000-R)/22000 : 0;
+    if (R>25000 && R<=35000) d13 += 65;
+    // ulteriore detrazione cuneo (L. 207/2024, c. 6)
+    var ult = R>20000 && R<=32000 ? 1000 : R>32000 && R<=40000 ? 1000*(40000-R)/8000 : 0;
+    var irpef = Math.max(0, lorda - d13 - ult);
+    // trattamento integrativo (DL 3/2020): pieno fino a 15.000 se imposta lorda > detrazione - 75
+    var ti = (R>0 && R<=15000 && lorda > d13-75) ? 1200 : 0;
+    // addizionali dovute solo se è dovuta IRPEF netta
+    var add = irpef>0 ? scaglioni(R, P.addReg) + R*o.com/100 : 0;
+    var neta = ral - cdip - irpef - add + esente + ti;
+    // contributo addizionale NASpI 1,4% sui contratti a termine (L. 92/2012, art. 2 c. 28)
+    var caz = ral*(o.inpsAz+o.inail+(o.td?1.4:0))/100, tfr = ral*P.tfr;
+    return {ral:ral, cdip:cdip, irpef:irpef, add:add, bonus:esente+ti, ult:ult, neta:neta, netm:neta/o.mens, caz:caz, tfr:tfr, costo:ral+caz+tfr};
+  }
+  function daNetto(netm, o){
+    var lo=0, hi=1000000;
+    for (var i=0;i<60;i++){ var mid=(lo+hi)/2; if (calcola(mid,o).netm < netm) lo=mid; else hi=mid; }
+    return calcola(hi,o);
+  }
+  window.ppCalcola = calcola; window.ppDaNetto = daNetto;
+  if (typeof document==='undefined' || !document.getElementById('pp-ral')) return;
+
+  var $ = function(id){ return document.getElementById(id); };
+  var fmt = new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR',maximumFractionDigits:0,useGrouping:'always'});
+  var mode = 'lordo';
+  function num(id){ var v=parseFloat(String($(id).value).replace(',','.')); return isNaN(v)?0:v; }
+  function aggiorna(){
+    var o = {mens:+$('pp-mens').value, td:$('pp-td').value==='1', inpsDip:num('pp-inpsdip'), inpsAz:num('pp-inpsaz'), inail:num('pp-inail'), com:num('pp-com')};
+    var r = mode==='lordo' ? calcola(num('pp-ral'),o) : daNetto(num('pp-net'),o);
+    $('o-netm').textContent=fmt.format(r.netm); $('o-ral').textContent=fmt.format(r.ral); $('o-costo').textContent=fmt.format(r.costo);
+    $('o-ral2').textContent=fmt.format(r.ral); $('o-cdip').textContent=fmt.format(r.cdip); $('o-irpef').textContent=fmt.format(r.irpef);
+    $('o-add').textContent=fmt.format(r.add); $('o-bonus').textContent=fmt.format(r.bonus); $('o-neta').textContent=fmt.format(r.neta);
+    $('o-caz').textContent=fmt.format(r.caz); $('o-tfr').textContent=fmt.format(r.tfr); $('o-costo2').textContent=fmt.format(r.costo);
+  }
+  document.querySelectorAll('.pp-tab').forEach(function(b){ b.addEventListener('click', function(){
+    document.querySelectorAll('.pp-tab').forEach(function(x){x.classList.remove('on')}); b.classList.add('on');
+    mode=b.dataset.mode; $('pp-f-lordo').hidden = mode!=='lordo'; $('pp-f-netto').hidden = mode!=='netto'; aggiorna();
+  }); });
+  document.querySelectorAll('.pp-calc input, .pp-calc select').forEach(function(el){ el.addEventListener('input', aggiorna); });
+  aggiorna();
+})();
+</script>
+<!-- ============ FINE CALCOLATORE ============ -->
 
 <section id="link" class="section">
   <div class="wrap">
