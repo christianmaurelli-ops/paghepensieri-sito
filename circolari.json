@@ -1,6 +1,53 @@
 {
-  "aggiornato": "2026-12-07",
+  "aggiornato": "2026-12-16",
   "atti": [
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "124",
+      "data": "2026-12-14",
+      "titolo": "Fondo territoriale di Trento: contributo ordinario ridotto per il 2027",
+      "oggetto": "Riduzione, per l’anno 2027, della contribuzione ordinaria di finanziamento del Fondo territoriale intersettoriale della Provincia autonoma di Trento ai sensi del decreto interministeriale 15 novembre 2023. Deliberazione del Comitato amministratore del Fondo n. 23 dell’8 ottobre 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-124-del-14-12-2026_16443.html",
+      "sintesi": "Per il 2027 il contributo ordinario al Fondo territoriale intersettoriale di Trento scende dallo 0,50% allo 0,30% (riduzione del 40%), ripartito per due terzi a carico del datore e un terzo del lavoratore. Vale per i datori che nel semestre di riferimento hanno occupato in media fino a 5 dipendenti e che non hanno chiesto l'assegno di integrazione salariale da almeno 24 mesi. L'INPS attribuisce d'ufficio il codice autorizzazione \"2Q\" alle matricole con codice \"7V\"; la riduzione opera dalla competenza gennaio 2027."
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "123",
+      "data": "2026-12-11",
+      "titolo": "Convenzione INPS-ITALPMI per la riscossione dei contributi di assistenza contrattuale",
+      "oggetto": "Convenzione tra l’INPS e l’Associazione Italpmi Federazione Delle Piccole E Medie Imprese (ITALPMI) per la riscossione dei contributi per assistenza contrattuale stabiliti dai contratti di lavoro, ai sensi dell’articolo unico della legge 4 giugno 1973, n. 311. Istruzioni operative e contabili. Variazioni al piano dei conti",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-123-del-11-12-2026_16440.html"
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "122",
+      "data": "2026-12-11",
+      "titolo": "Convenzione INPS-F.I.A.L.S. sui contributi associativi della disoccupazione agricola",
+      "oggetto": "Convenzione fra l'INPS e l’Organizzazione sindacale F.I.A.L.S. Federazione Italiana Autonomie Locali Sanità, per la riscossione dei contributi associativi sull'indennità ordinaria di disoccupazione e di trattamento speciale di disoccupazione di cui sono beneficiari i lavoratori agricoli, ai sensi dell'articolo 2 della legge 27 dicembre 1973, n. 852. Istruzioni operative e contabili. Variazioni al piano dei conti",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-122-del-11-12-2026_16439.html"
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "121",
+      "data": "2026-12-11",
+      "titolo": "Congedo per malattie oncologiche e invalidanti: contributi volontari",
+      "oggetto": "Domanda di autorizzazione al versamento dei contributi volontari per i periodi di congedo di cui all’articolo 1, comma 1, della legge 18 luglio 2025, n. 106. Modalità applicative e istruzioni contabili",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-121-del-11-12-2026_16438.html",
+      "sintesi": "I dipendenti pubblici e privati con malattie oncologiche, invalidanti o croniche (invalidità almeno al 74%) possono fruire di un congedo non retribuito fino a 24 mesi (L. 106/2025), che non dà copertura previdenziale. La circolare consente di coprirlo, in alternativa al riscatto, con contributi volontari, previa domanda di autorizzazione corredata dalla documentazione del congedo. Valgono solo i periodi dal 9 agosto 2025 in poi, non coperti da altra contribuzione."
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "120",
+      "data": "2026-12-09",
+      "titolo": "Maternità fuori dal rapporto di lavoro: nuova domanda telematica di accredito figurativo",
+      "oggetto": "Presentazione telematica delle domande di accredito della contribuzione figurativa per il riconoscimento dei periodi corrispondenti al congedo di maternità/paternità verificatisi al di fuori del rapporto di lavoro di cui all’articolo 25, comma 2, del decreto legislativo 26 marzo 2001, n. 151",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-120-del-09-12-2026_16434.html"
+    },
     {
       "ente": "INPS",
       "tipo": "Circolare",
@@ -132,6 +179,15 @@
       "titolo": "F24: ridenominata la causale SALU per i contributi agli enti bilaterali",
       "oggetto": "Causali contributo per il versamento, tramite modello F24, dei contributi all'INPS da destinare ad Enti Bilaterali – Ridenominazione causale contributo SALU",
       "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10440314/RIS_n_44_del_10_11_2026.pdf/258fc4e7-c13d-0dc3-d162-b7abae497d4c"
+    },
+    {
+      "ente": "INAIL",
+      "tipo": "Circolare",
+      "numero": "50",
+      "data": "2026-12-14",
+      "titolo": "Specialisti ambulatoriali INAIL: sanzioni e procedimenti disciplinari",
+      "oggetto": "Ricognizione della normativa in materia di sanzioni e procedimenti disciplinari contenuta nel nuovo Accordo collettivo nazionale per la disciplina dei rapporti con gli specialisti ambulatoriali interni allegato al Verbale d’intesa Inail/Sumai e Cisl medici, sottoscritto in data 9 luglio 2026, che ha recepito l’Accordo collettivo nazionale sottoscritto in data 5 novembre 2025 e ratificato dalla Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province autonome di Trento e Bolzano il 5 febbraio 2026.",
+      "url": "https://www.inail.it/portale/it/atti-e-documenti/note-provvedimenti-e-istruzioni-operative/normativa-circolari-inail/dettaglio.2026.12.circolare-inail-50-del-14-dicembre-2026.html"
     }
   ]
 }
