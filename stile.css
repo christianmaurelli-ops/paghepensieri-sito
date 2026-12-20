@@ -79,3 +79,7 @@ h2{font-size:40px;margin:0 0 28px}
 .circ-empty{color:var(--soft)}
 .circ-note{font-size:13px;color:var(--soft);margin-top:30px}
 @media(max-width:760px){.circ-head time{margin-left:0;width:100%}}
+
+.hero-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+.hero-video{cursor:pointer;width:100%;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 40px rgba(43,39,36,.12);display:block;background:var(--alt)}
+@media(min-width:980px){.hero-grid{grid-template-columns:1.05fr 1fr}.hero .lead{max-width:none}}
