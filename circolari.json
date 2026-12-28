@@ -1,6 +1,93 @@
 {
-  "aggiornato": "2026-12-16",
+  "aggiornato": "2026-12-28",
   "atti": [
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "133",
+      "data": "2026-12-23",
+      "titolo": "Conguaglio contributivo di fine anno 2026: le istruzioni",
+      "oggetto": "Conguaglio di fine anno 2026 dei contributi previdenziali e assistenziali",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-133-del-23-12-2026_16452.html",
+      "sintesi": "Il conguaglio dei contributi 2026 si può fare con la denuncia di dicembre 2026 (versamento entro il 18 gennaio 2027) o di gennaio 2027 (entro il 16 febbraio 2027); per TFR al Fondo di Tesoreria e misure compensative c'è tempo anche con quella di febbraio (16 marzo 2027). Per il 2026 il massimale è di 122.295 euro e il contributo aggiuntivo IVS dell'1% scatta oltre 56.224 euro. I fringe benefit sono esenti fino a 1.000 euro (2.000 con figli a carico): se si supera la soglia, i contributi sono dovuti sull'intero valore. Per le auto in uso promiscuo il valore del 2026 va ricalcolato secondo le regole del D.Lgs. 148/2026."
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "132",
+      "data": "2026-12-23",
+      "titolo": "Convenzione INPS-SANI.S.P. per la riscossione dei contributi al Fondo",
+      "oggetto": "Convenzione fra l’INPS e il Fondo Integrativo del Servizio Sanitario Nazionale ai sensi dell'articolo 9 del d.lgs. 502/92 (SANI.S.P.) - Codice Tributo SALU - avente a oggetto la riscossione dei contributi da destinare al finanziamento delle attività dell’Ente medesimo. Istruzioni contabili e variazione al piano dei conti",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-132-del-23-12-2026_16451.html"
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "131",
+      "data": "2026-12-23",
+      "titolo": "Edilizia: confermata per il 2026 la riduzione contributiva dell’11,50%",
+      "oggetto": "Articolo 29 del decreto-legge 23 giugno 1995, n. 244, convertito, con modificazioni, dalla legge 8 agosto 1995, n. 341, e successive modificazioni. Conferma della riduzione contributiva nel settore dell’edilizia per l’anno 2026. Indicazioni operative",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-131-del-23-12-2026_16449.html",
+      "sintesi": "Anche per il 2026 le imprese edili hanno diritto alla riduzione dell'11,50% sui contributi diversi da quelli pensionistici, solo per gli operai occupati 40 ore a settimana (esclusi i part-time). Servono il DURC regolare, il rispetto dei contratti collettivi e nessuna condanna definitiva in materia di sicurezza nei cinque anni precedenti. La domanda si invia online con il modulo \"Rid-Edil\" entro il 15 aprile 2027; il beneficio, arretrati compresi, si recupera nei flussi UniEmens fino alla competenza di marzo 2027. Restano fuori gli installatori di impianti."
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "130",
+      "data": "2026-12-23",
+      "titolo": "Congedo parentale: come si contano e si indennizzano i giorni",
+      "oggetto": "Computo e indennizzo dei periodi di congedo parentale di cui agli articoli 32 e seguenti del decreto legislativo 26 marzo 2001, n. 151",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-130-del-23-12-2026_16448.html",
+      "sintesi": "L'INPS riepiloga come contare i giorni di congedo parentale. Senza una ripresa effettiva del lavoro tra una frazione e l'altra, il congedo è un periodo unico: sabati, domeniche e festivi al suo interno si contano, tranne quelli compresi in ferie, malattia o altre assenze. Tutte le giornate conteggiate vanno indennizzate, se spetta l'indennità. Ciascun genitore deve usare prima i propri 3 mesi non trasferibili e solo dopo gli ulteriori 3 mesi della coppia. Nel part-time la durata del congedo non si riduce, si riproporziona solo l'indennità."
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "128",
+      "data": "2026-12-21",
+      "titolo": "Convenzione INPS-ESBI per la riscossione dei contributi all’ente bilaterale",
+      "oggetto": "Convenzione fra l’INPS e l'Ente Bilaterale Intersettoriale E.S.B.I. (ESBI) – Codice Tributo BISE - avente a oggetto la riscossione dei contributi da destinare al finanziamento delle attività dell’Ente medesimo. Istruzioni contabili e variazione al piano dei conti",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-128-del-21-12-2026_16447.html"
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "127",
+      "data": "2026-12-21",
+      "titolo": "Contributi in ritardo o a rate: nuovi tassi dal 23 dicembre 2026",
+      "oggetto": "Variazione della misura dell’interesse di dilazione e di differimento e delle somme aggiuntive per omesso o ritardato versamento dei contributi previdenziali e assistenziali",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-127-del-21-12-2026_16446.html",
+      "sintesi": "Dopo il rialzo dei tassi BCE, dal 23 dicembre 2026 l'interesse su rateazioni e differimenti dei contributi INPS sale al 4,90% annuo; i piani di rateazione già notificati non cambiano. La sanzione civile per omesso o ritardato versamento è dell'8,40% annuo, ma scende al 2,90% se si paga spontaneamente e in unica soluzione entro 120 giorni dalla scadenza."
+    },
+    {
+      "ente": "INPS",
+      "tipo": "Circolare",
+      "numero": "126",
+      "data": "2026-12-18",
+      "titolo": "Interessi legali al 3,40% dal 1° gennaio 2027",
+      "oggetto": "Decreto del Ministro dell’Economia e delle finanze 14 dicembre 2026, recante “Determinazione del saggio degli interessi legali per l’anno 2027”, pubblicato nella Gazzetta Ufficiale n. 291 del 15 dicembre 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-126-del-18-12-2026_16445.html",
+      "sintesi": "Dal 1° gennaio 2027 il tasso di interesse legale passa dall'1,60% al 3,40% annuo (D.M. 14 dicembre 2026). Sul fronte dei contributi incide nei casi in cui le sanzioni civili sono ridotte alla misura degli interessi legali, per i contributi con scadenza dal 1° gennaio 2027. Per i debiti già pendenti si applicano i tassi in vigore nei singoli periodi."
+    },
+    {
+      "ente": "INAIL",
+      "tipo": "Circolare",
+      "numero": "52",
+      "data": "2026-12-22",
+      "titolo": "INAIL Sardegna: nuove denominazioni e competenze delle sedi",
+      "oggetto": "Aggiornamento della denominazione delle Direzioni territoriali della Direzione regionale Sardegna e della competenza territoriale delle Unità operative territoriali di certificazione, verifica e ricerca di Cagliari e Sassari.",
+      "url": "https://www.inail.it/portale/it/atti-e-documenti/note-provvedimenti-e-istruzioni-operative/normativa-circolari-inail/dettaglio.2026.12.circ-n-52-dic-2026.html"
+    },
+    {
+      "ente": "INAIL",
+      "tipo": "Circolare",
+      "numero": "51",
+      "data": "2026-12-22",
+      "titolo": "Premi INAIL in ritardo o a rate: nuovi tassi dal 23 dicembre 2026",
+      "oggetto": "Pagamento dei premi e accessori. Modifica del tasso di interesse di rateazione e della misura delle sanzioni civili.",
+      "url": "https://www.inail.it/portale/it/atti-e-documenti/note-provvedimenti-e-istruzioni-operative/normativa-circolari-inail/dettaglio.2026.12.circ-n-51-del-22-dic-2026.html",
+      "sintesi": "Per le domande di rateazione di premi e accessori presentate dal 23 dicembre 2026 il tasso è del 4,90% annuo; i piani già in corso non cambiano. La sanzione civile per premi non versati o versati in ritardo è dell'8,40% annuo, ridotta al 2,90% se si paga spontaneamente e in unica soluzione entro 120 giorni dalla scadenza."
+    },
     {
       "ente": "INPS",
       "tipo": "Circolare",
