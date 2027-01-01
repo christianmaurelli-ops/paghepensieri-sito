@@ -122,6 +122,8 @@
           <label class="pf-f">Affitto e utenze<input class="pf-s" type="number" min="0" step="50" placeholder="0" inputmode="numeric"></label>
           <label class="pf-f">Telefono, software, altro<input class="pf-s" type="number" min="0" step="50" placeholder="0" inputmode="numeric"></label>
         </div>
+        <label class="pf-f">RAL del dipendente che vuoi assumere<input id="pf-dip" type="number" min="0" step="500" placeholder="0" inputmode="numeric"></label>
+        <p class="nota" id="pf-dip-n" style="margin:-6px 0 12px"></p>
         <p class="pf-tot"><span>Totale spese</span><span id="pf-stot">0 €</span></p>
       </fieldset>
 
@@ -151,6 +153,9 @@
   <div class="pf-testo">
     <h2>Perché guardare solo le tasse inganna</h2>
     <p>Nel forfettario le spese non si deducono una per una: il fisco le presume con una percentuale. Ogni euro speso in più riduce quindi di un euro quello che resta in tasca. Per chi compra merce o usa molta attrezzatura è la voce che decide il confronto.</p>
+    <h2>E se il forfettario assume?</h2>
+    <p>Può farlo, ma le spese lorde per il personale non devono superare <strong>20.000 euro</strong> l'anno, altrimenti esce dal regime dall'anno successivo. Contando anche contributi e TFR, come è prudente fare, ci sta una RAL di circa 14.600 euro: in pratica un part-time.</p>
+    <p>Il costo del dipendente non si deduce dal reddito forfettario. Per coprire 20.000 euro di costo un artigiano di servizi deve fatturare circa 26.200 euro in più. Prima di assumere vale la pena confrontare il forfettario con il regime ordinario, dove il costo è deducibile.</p>
     <h2>Le ipotesi del calcolo</h2>
     <p><strong>Dipendente:</strong> settore privato, anno intero, unico reddito, nessun familiare a carico, residenza a Bergamo. Contributi 9,19%, IRPEF e detrazioni 2027, TFR al netto dell'imposta stimata.</p>
     <p><strong>Forfettario:</strong> imposta del 15%, contributi INPS dedotti, parametri INPS 2026 in attesa di quelli 2027. L'aliquota del 5% per le nuove attività non è considerata.</p>
@@ -227,6 +232,8 @@
     var att=$('pf-att').value, pro=att==='pro';
     $('pf-rid-w').style.display=pro?'none':'';
     var spese=0; document.querySelectorAll('.pf-s').forEach(function(e){spese+=Math.max(0,parseFloat(e.value)||0)});
+    var rd=Math.max(0,parseFloat($('pf-dip').value)||0), cd=rd*(1+P.oneri+1/13.5-.005); spese+=cd;
+    $('pf-dip-n').textContent=rd?'Costo stimato con contributi, INAIL e TFR: '+eur(cd)+', già nel totale.':'';
     var ip=document.querySelector('input[name=pf-ip]:checked').value;
     var o={imp:imp,att:att,rid:!pro&&$('pf-rid').checked,ip:ip,spese:spese,fondo:$('pf-fon').checked,polizza:$('pf-pol').checked,piena:$('pf-pen').value==='1',ren:parseFloat($('pf-ren').value)};
     var r=confronta(o), D=r.D, F=r.F, a=Math.abs(r.diff);
@@ -246,6 +253,8 @@
     if(D.ral<P.minimaleDip) v.push('Una RAL di '+eur(D.ral)+' è sotto il minimale contributivo di un tempo pieno: il confronto è realistico solo con un part-time.');
     if(imp>85000) v.push('Oltre 85.000 € di ricavi si applica l\'IVA dall\'anno successivo. Chi lavora con i privati potrebbe non riuscire ad aumentare i prezzi.'+(o.rid?' Per la riduzione del 35% in questa fascia si attendono le istruzioni INPS.':''));
     if(F.pensK<P.soglia) v.push('Con questi versamenti la pensione stimata è di '+eur(F.pensK)+' lordi l\'anno, sotto i 7.328 € che nel 2027 servono per la pensione di vecchiaia ordinaria a chi è tutto nel contributivo.');
+    if(rd>20000) v.push('Per restare nel forfettario le spese lorde per il personale non devono superare 20.000 € l\'anno: con questa RAL si esce dal regime dall\'anno successivo.');
+    else if(cd>20000) v.push('Attenzione al limite di 20.000 € l\'anno per le spese di personale: contando contributi e TFR, come è prudente fare, questo dipendente lo supera e si esce dal forfettario dall\'anno successivo.');
     if(F.resta<0) v.push('Con queste spese l\'attività è in perdita.');
     $('pf-avvisi').innerHTML=v.map(function(t){return '<p class="pf-avv">'+t+'</p>'}).join('');
   }
